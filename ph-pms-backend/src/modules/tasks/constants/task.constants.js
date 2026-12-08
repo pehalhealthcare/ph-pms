@@ -1,0 +1,28 @@
+export const TASK_STATUS = Object.freeze({
+  BACKLOG: 'BACKLOG',
+  SELECTED: 'SELECTED',
+  TO_DO: 'TO_DO',
+  IN_PROGRESS: 'IN_PROGRESS',
+  CODE_REVIEW: 'CODE_REVIEW',
+  QA: 'QA',
+  UAT: 'UAT',
+  DONE: 'DONE',
+  BLOCKED: 'BLOCKED',
+  REJECTED: 'REJECTED',
+  REOPENED: 'REOPENED',
+  ON_HOLD: 'ON_HOLD',
+  CANCELLED: 'CANCELLED',
+});
+
+export const TASK_STATUS_VALUES =
+  Object.values(TASK_STATUS);
+
+export const TASK_PRIORITY = Object.freeze({
+  LOW: 'LOW',
+  MEDIUM: 'MEDIUM',
+  HIGH: 'HIGH',
+  CRITICAL: 'CRITICAL',
+});
+
+export const TASK_PRIORITY_VALUES =
+  Object.values(TASK_PRIORITY);

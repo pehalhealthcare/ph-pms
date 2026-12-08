@@ -1,0 +1,5 @@
+export const BRD_DOCUMENT_TYPE = 'BRD';
+
+export const BRD_TITLE_MAX_LENGTH = 200;
+
+export const BRD_DESCRIPTION_MAX_LENGTH = 10000;

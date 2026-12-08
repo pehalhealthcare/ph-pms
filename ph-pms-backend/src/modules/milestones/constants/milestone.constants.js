@@ -1,0 +1,5 @@
+export const MILESTONE_DEFAULT_WEIGHT = 0;
+
+export const MILESTONE_MAX_WEIGHT = 100;
+
+export const MILESTONE_TOTAL_WEIGHT = 100;

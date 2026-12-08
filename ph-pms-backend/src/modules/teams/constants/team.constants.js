@@ -1,0 +1,19 @@
+export const TEAM_STATUS = Object.freeze({
+  ACTIVE: 'ACTIVE',
+  INACTIVE: 'INACTIVE',
+  ARCHIVED: 'ARCHIVED',
+});
+
+export const TEAM_TYPES = Object.freeze({
+  DEVELOPMENT: 'DEVELOPMENT',
+  QA: 'QA',
+  DESIGN: 'DESIGN',
+  DEVOPS: 'DEVOPS',
+  MANAGEMENT: 'MANAGEMENT',
+  SALES: 'SALES',
+  SUPPORT: 'SUPPORT',
+  CROSS_FUNCTIONAL: 'CROSS_FUNCTIONAL',
+  OTHER: 'OTHER',
+});
+
+export const DEFAULT_TEAM_ORDER = 0;

@@ -1,0 +1,21 @@
+export const SKILL_STATUS = Object.freeze({
+  ACTIVE: 'ACTIVE',
+  INACTIVE: 'INACTIVE',
+  ARCHIVED: 'ARCHIVED',
+});
+
+export const SKILL_TYPES = Object.freeze({
+  TECHNICAL: 'TECHNICAL',
+  SOFT: 'SOFT',
+  MANAGEMENT: 'MANAGEMENT',
+  DOMAIN: 'DOMAIN',
+  TOOL: 'TOOL',
+  OTHER: 'OTHER',
+});
+
+export const SKILL_LEVELS = Object.freeze({
+  BEGINNER: 'BEGINNER',
+  INTERMEDIATE: 'INTERMEDIATE',
+  ADVANCED: 'ADVANCED',
+  EXPERT: 'EXPERT',
+});

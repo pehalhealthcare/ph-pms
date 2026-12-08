@@ -1,0 +1,30 @@
+export const EMPLOYEE_STATUS = Object.freeze({
+  ACTIVE: 'ACTIVE',
+  INACTIVE: 'INACTIVE',
+  ON_LEAVE: 'ON_LEAVE',
+  SUSPENDED: 'SUSPENDED',
+  TERMINATED: 'TERMINATED',
+  RESIGNED: 'RESIGNED',
+});
+
+export const EMPLOYEE_TYPES = Object.freeze({
+  FULL_TIME: 'FULL_TIME',
+  PART_TIME: 'PART_TIME',
+  CONTRACT: 'CONTRACT',
+  FREELANCER: 'FREELANCER',
+  INTERN: 'INTERN',
+  CONSULTANT: 'CONSULTANT',
+});
+
+export const EMPLOYMENT_MODES = Object.freeze({
+  OFFICE: 'OFFICE',
+  REMOTE: 'REMOTE',
+  HYBRID: 'HYBRID',
+});
+
+export const GENDER_TYPES = Object.freeze({
+  MALE: 'MALE',
+  FEMALE: 'FEMALE',
+  OTHER: 'OTHER',
+  PREFER_NOT_TO_SAY: 'PREFER_NOT_TO_SAY',
+});

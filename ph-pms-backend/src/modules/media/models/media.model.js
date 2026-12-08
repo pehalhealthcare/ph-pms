@@ -1,0 +1,2 @@
+import mongoose from 'mongoose';
+const schema=new mongoose.Schema({originalName:String,resourceType:{type:String,enum:['image','video','raw'],required:true},mimeType:String,size:Number,format:String,width:Number,height:Number,duration:Number,publicId:{type:String,required:true,unique:true},url:String,secureUrl:String,entityType:String,entityId:mongoose.Schema.Types.ObjectId,organizationId:mongoose.Schema.Types.ObjectId,uploadedBy:mongoose.Schema.Types.ObjectId},{timestamps:true}); export const Media=mongoose.model('Media',schema);

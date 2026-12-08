@@ -1,0 +1,1 @@
+import * as s from '../services/media.service.js'; import {ok,created} from '../../../utils/api-response.js'; export const upload=async(req,res)=>created(res,await s.upload(req.file,{entityType:req.body.entityType,entityId:req.body.entityId,folder:req.body.folder},req.user)); export const remove=async(req,res)=>ok(res,await s.remove(req.params.id),'Deleted');

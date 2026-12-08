@@ -1,0 +1,1 @@
+export function errorMiddleware(err,req,res,next){const status=err.statusCode||500; req.log?.error?.({err,requestId:req.id},'request error'); res.status(status).json({success:false,message:status===500?'Internal server error':err.message,requestId:req.id,...(process.env.NODE_ENV!=='production'?{stack:err.stack}: {})});}

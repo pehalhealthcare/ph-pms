@@ -1,0 +1,4 @@
+import cloudinary,{cloudinaryEnabled} from '../config/cloudinary.js'; import {env} from '../config/env.js';
+export async function uploadBuffer(buffer,{folder=env.CLOUDINARY_FOLDER,resourceType='auto',publicId}={}){if(!cloudinaryEnabled) throw Object.assign(new Error('Cloudinary is not configured'),{statusCode:503}); return new Promise((resolve,reject)=>{const stream=cloudinary.uploader.upload_stream({folder,resource_type:resourceType,public_id:publicId,overwrite:false},(err,result)=>err?reject(err):resolve(result));stream.end(buffer)})}
+export const deleteAsset=(publicId,resourceType='image')=>cloudinary.uploader.destroy(publicId,{resource_type:resourceType});
+export const signedUrl=(publicId,resourceType='image')=>cloudinary.url(publicId,{secure:true,resource_type:resourceType,sign_url:true});
